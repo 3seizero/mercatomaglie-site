@@ -133,6 +133,12 @@ git add . && git commit -m "descrizione" && git push
   `data/mappa/area-mercatale-v2.svg` + `data/seed/posteggi-mappa.json`, metodo e
   anomalie in `docs/MAPPA-V2.md`. In attesa di revisione di Carlo; la calibrazione
   GEO dell'app resta valida (stesso sistema di coordinate).
+- Pannelli 70x100 (stampa): `scripts/pannelli/genera-pannelli.py` (ReportLab) rigenera
+  `docs/pannelli/Pannello-01-espositori.pdf` e `Pannello-02-piantina.pdf` dai dati pubblici della webapp
+  (`node scripts/firebase/esporta-pannelli.mjs` prima) e dall'SVG della planimetria; QR verso /app/.
+  Ricostruito il 18/12/2026 dai PDF del 24/09 (originali in `docs/pannelli/originali-2026-09-24/`, la chat
+  che li aveva creati non è più disponibile); vedi scripts/pannelli/README.md. Sul server i PDF stanno in
+  `mercati.visitmaglie.com/downloads/` (caricati a mano, fuori dal deploy Git).
 
 ## Prossimi sviluppi pianificati
 - [x] Firebase Firestore (presenze; anagrafiche ancora dal bundle)

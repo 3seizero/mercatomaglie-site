@@ -1,0 +1,948 @@
+{
+ "_nota": "Generato da scripts/firebase/esporta-pannelli.mjs da Firestore pubblico/area-mercatale. Non modificare a mano.",
+ "mercato": "area-mercatale",
+ "esportato": "2026-12-18",
+ "posteggi": {
+  "A-1": {
+   "stato": "assegnato",
+   "nome": "Perrotta Gianpiero"
+  },
+  "A-2": {
+   "stato": "assegnato",
+   "nome": "Perrotta Gianpiero"
+  },
+  "A-3": {
+   "stato": "assegnato",
+   "nome": "Biondino Roberta"
+  },
+  "A-4": {
+   "stato": "assegnato",
+   "nome": "De Tommaso Maurizio"
+  },
+  "A-5": {
+   "stato": "assegnato",
+   "nome": "Accogli Raffaele"
+  },
+  "A-6": {
+   "stato": "assegnato",
+   "nome": "Stefanelli Marco"
+  },
+  "A-7": {
+   "stato": "assegnato",
+   "nome": "Terragno Antonio"
+  },
+  "A-8": {
+   "stato": "assegnato",
+   "nome": "Resta Vincenzo"
+  },
+  "A-9": {
+   "stato": "assegnato",
+   "nome": "Paglialonga Alberto"
+  },
+  "A-10": {
+   "stato": "vacante"
+  },
+  "A-11": {
+   "stato": "assegnato",
+   "nome": "Riccardo Vito Giovanni"
+  },
+  "A-12": {
+   "stato": "assegnato",
+   "nome": "Za Giampaolo"
+  },
+  "A-13": {
+   "stato": "assegnato",
+   "nome": "Scrascia Adriano"
+  },
+  "A-14": {
+   "stato": "vacante"
+  },
+  "A-15": {
+   "stato": "vacante"
+  },
+  "A-16": {
+   "stato": "vacante"
+  },
+  "A-17": {
+   "stato": "vacante"
+  },
+  "A-18": {
+   "stato": "assegnato",
+   "nome": "Scrimieri Giovanni"
+  },
+  "A-19": {
+   "stato": "assegnato",
+   "nome": "Caiulo Marco"
+  },
+  "A-20": {
+   "stato": "vacante"
+  },
+  "A-21": {
+   "stato": "vacante"
+  },
+  "A-22": {
+   "stato": "assegnato",
+   "nome": "Viceconte Francesko"
+  },
+  "A-23": {
+   "stato": "assegnato",
+   "nome": "Miccoli Massimiliano"
+  },
+  "A-24": {
+   "stato": "assegnato",
+   "nome": "Abbigliamento e Confezioni di Tedesco Vincenzo"
+  },
+  "A-25": {
+   "stato": "assegnato",
+   "nome": "Nico Tessuti di Nico Tonio"
+  },
+  "A-26": {
+   "stato": "assegnato",
+   "nome": "Matricoti Dario"
+  },
+  "A-27": {
+   "stato": "assegnato",
+   "nome": "De Matteis Moda di De Matteis Claudio"
+  },
+  "A-28": {
+   "stato": "assegnato",
+   "nome": "Cavaliere Luca"
+  },
+  "A-29": {
+   "stato": "assegnato",
+   "nome": "Verardi Massimo"
+  },
+  "A-30": {
+   "stato": "assegnato",
+   "nome": "Due Emme di Micello Massimo"
+  },
+  "A-31": {
+   "stato": "assegnato",
+   "nome": "Fitto Francesco"
+  },
+  "A-32": {
+   "stato": "assegnato",
+   "nome": "Spagnolo Sebastiano"
+  },
+  "A-33": {
+   "stato": "assegnato",
+   "nome": "Caputo Pasquale"
+  },
+  "A-34": {
+   "stato": "assegnato",
+   "nome": "Marcuccio Sebastiano"
+  },
+  "A-35": {
+   "stato": "assegnato",
+   "nome": "Blonda Luciano"
+  },
+  "A-36": {
+   "stato": "assegnato",
+   "nome": "Cafaro Cesario"
+  },
+  "A-37": {
+   "stato": "assegnato",
+   "nome": "Papa Roberto"
+  },
+  "A-38": {
+   "stato": "vacante"
+  },
+  "A-39": {
+   "stato": "vacante"
+  },
+  "A-40": {
+   "stato": "vacante"
+  },
+  "A-41": {
+   "stato": "assegnato",
+   "nome": "Ettaqy M'Hamed"
+  },
+  "A-42": {
+   "stato": "assegnato",
+   "nome": "Beccarisi Claudio"
+  },
+  "A-43": {
+   "stato": "assegnato",
+   "nome": "De Pascali Antonio"
+  },
+  "A-44": {
+   "stato": "assegnato",
+   "nome": "Levanto Alessandro"
+  },
+  "A-45": {
+   "stato": "assegnato",
+   "nome": "Morrone Salvatore"
+  },
+  "A-46": {
+   "stato": "vacante"
+  },
+  "A-47": {
+   "stato": "vacante"
+  },
+  "A-48": {
+   "stato": "assegnato",
+   "nome": "Tundo Sergio"
+  },
+  "A-49": {
+   "stato": "vacante"
+  },
+  "A-50": {
+   "stato": "assegnato",
+   "nome": "Conte S.A.S. di Cosimo Conte & C."
+  },
+  "A-51": {
+   "stato": "assegnato",
+   "nome": "RDN S.R.L."
+  },
+  "A-52": {
+   "stato": "assegnato",
+   "nome": "RDN S.R.L."
+  },
+  "A-53": {
+   "stato": "vacante"
+  },
+  "A-54": {
+   "stato": "vacante"
+  },
+  "A-55/56": {
+   "stato": "vacante"
+  },
+  "A-57": {
+   "stato": "vacante"
+  },
+  "A-58": {
+   "stato": "assegnato",
+   "nome": "Settimo Gianni"
+  },
+  "A-59": {
+   "stato": "assegnato",
+   "nome": "Antonaci Giovanni"
+  },
+  "A-60": {
+   "stato": "vacante"
+  },
+  "A-61": {
+   "stato": "vacante"
+  },
+  "A-62": {
+   "stato": "assegnato",
+   "nome": "Macri' Emanuele"
+  },
+  "A-63": {
+   "stato": "vacante"
+  },
+  "A-64": {
+   "stato": "assegnato",
+   "nome": "Monte Alessandro"
+  },
+  "A-65": {
+   "stato": "assegnato",
+   "nome": "Babyland di Congedo Domenico"
+  },
+  "A-66": {
+   "stato": "assegnato",
+   "nome": "Nuzzo Luigi"
+  },
+  "A-67": {
+   "stato": "vacante"
+  },
+  "A-68": {
+   "stato": "assegnato",
+   "nome": "Scrascia Antonio"
+  },
+  "A-69": {
+   "stato": "vacante"
+  },
+  "A-70": {
+   "stato": "vacante"
+  },
+  "A-71": {
+   "stato": "vacante"
+  },
+  "A-72": {
+   "stato": "vacante"
+  },
+  "A-73": {
+   "stato": "assegnato",
+   "nome": "Levanto Nicola"
+  },
+  "A-74": {
+   "stato": "assegnato",
+   "nome": "Polimeno Salvatore"
+  },
+  "A-75": {
+   "stato": "vacante"
+  },
+  "A-76": {
+   "stato": "assegnato",
+   "nome": "Fall Moustapha"
+  },
+  "A-77": {
+   "stato": "assegnato",
+   "nome": "Luzio Enrico"
+  },
+  "A-78": {
+   "stato": "assegnato",
+   "nome": "Sponziello Fernando"
+  },
+  "A-79": {
+   "stato": "assegnato",
+   "nome": "Carrozzini Sergio"
+  },
+  "A-80": {
+   "stato": "assegnato",
+   "nome": "De Santis Pantaleo"
+  },
+  "A-81": {
+   "stato": "vacante"
+  },
+  "A-82": {
+   "stato": "assegnato",
+   "nome": "Carcagni' Francesco"
+  },
+  "A-83": {
+   "stato": "assegnato",
+   "nome": "Antonaci Luigi"
+  },
+  "A-84": {
+   "stato": "assegnato",
+   "nome": "Resta Salvatore"
+  },
+  "A-85": {
+   "stato": "assegnato",
+   "nome": "Pisanello Luigi"
+  },
+  "A-86": {
+   "stato": "assegnato",
+   "nome": "Migliaccio Massimo"
+  },
+  "A-87": {
+   "stato": "vacante"
+  },
+  "A-88": {
+   "stato": "assegnato",
+   "nome": "Laghezza Michele"
+  },
+  "A-89": {
+   "stato": "assegnato",
+   "nome": "Fiorentino Salvatore"
+  },
+  "A-90": {
+   "stato": "assegnato",
+   "nome": "Fiorentino Claudio"
+  },
+  "A-90bis": {
+   "stato": "vacante"
+  },
+  "A-91": {
+   "stato": "vacante"
+  },
+  "A-92": {
+   "stato": "vacante"
+  },
+  "A-93": {
+   "stato": "vacante"
+  },
+  "A-93bis": {
+   "stato": "vacante"
+  },
+  "A-94": {
+   "stato": "assegnato",
+   "nome": "Notaro Cesario Antonio"
+  },
+  "A-95": {
+   "stato": "assegnato",
+   "nome": "De Pascali Fabrizio"
+  },
+  "A-96": {
+   "stato": "assegnato",
+   "nome": "De Matteis Moda di De Matteis Claudio"
+  },
+  "A-97": {
+   "stato": "vacante"
+  },
+  "A-98": {
+   "stato": "assegnato",
+   "nome": "Giannone Biagio"
+  },
+  "A-99": {
+   "stato": "vacante"
+  },
+  "A-99bis": {
+   "stato": "vacante"
+  },
+  "A-100": {
+   "stato": "assegnato",
+   "nome": "Tessuti-abbigliamento-biancheria S.R.L."
+  },
+  "A-101": {
+   "stato": "assegnato",
+   "nome": "Inglese Gianni"
+  },
+  "A-102": {
+   "stato": "vacante"
+  },
+  "A-103": {
+   "stato": "vacante"
+  },
+  "A-104": {
+   "stato": "assegnato",
+   "nome": "Poso Roberto"
+  },
+  "A-105": {
+   "stato": "assegnato",
+   "nome": "Ramundo Cosimo"
+  },
+  "A-106": {
+   "stato": "assegnato",
+   "nome": "Andrew S.A.S. di Venneri Mauro & C."
+  },
+  "A-107": {
+   "stato": "vacante"
+  },
+  "A-107bis": {
+   "stato": "vacante"
+  },
+  "A-108": {
+   "stato": "assegnato",
+   "nome": "Maruccia Ivano"
+  },
+  "A-109": {
+   "stato": "assegnato",
+   "nome": "Maggio Giuseppe"
+  },
+  "A-110": {
+   "stato": "vacante"
+  },
+  "A-111": {
+   "stato": "vacante"
+  },
+  "A-112": {
+   "stato": "vacante"
+  },
+  "A-113": {
+   "stato": "vacante"
+  },
+  "A-114": {
+   "stato": "vacante"
+  },
+  "A-115": {
+   "stato": "vacante"
+  },
+  "A-116": {
+   "stato": "vacante"
+  },
+  "A-117": {
+   "stato": "assegnato",
+   "nome": "Carlino Antonio"
+  },
+  "A-118": {
+   "stato": "vacante"
+  },
+  "A-118bis": {
+   "stato": "assegnato",
+   "nome": "Ghazi Abes"
+  },
+  "A-119": {
+   "stato": "vacante"
+  },
+  "A-120": {
+   "stato": "assegnato",
+   "nome": "Milanese Piero"
+  },
+  "A-121": {
+   "stato": "vacante"
+  },
+  "A-123": {
+   "stato": "vacante"
+  },
+  "A-124": {
+   "stato": "assegnato",
+   "nome": "Presicce Claudio"
+  },
+  "A-125": {
+   "stato": "vacante"
+  },
+  "A-126": {
+   "stato": "vacante"
+  },
+  "A-127": {
+   "stato": "vacante"
+  },
+  "A-128": {
+   "stato": "vacante"
+  },
+  "A-129": {
+   "stato": "vacante"
+  },
+  "A-130": {
+   "stato": "assegnato",
+   "nome": "Duca Massimo Antonio"
+  },
+  "A-131": {
+   "stato": "assegnato",
+   "nome": "Cannazza Adriano"
+  },
+  "A-132": {
+   "stato": "assegnato",
+   "nome": "Epifani Massimo Salvatore"
+  },
+  "A-133": {
+   "stato": "assegnato",
+   "nome": "DEDI di Doniselli Deborah"
+  },
+  "A-134": {
+   "stato": "assegnato",
+   "nome": "Erede Fiorentino Giuseppe Gabriele"
+  },
+  "A-135": {
+   "stato": "assegnato",
+   "nome": "Morrone Vincenzo"
+  },
+  "A-136": {
+   "stato": "vacante"
+  },
+  "A-137": {
+   "stato": "vacante"
+  },
+  "A-138": {
+   "stato": "vacante"
+  },
+  "A-139": {
+   "stato": "vacante"
+  },
+  "A-140": {
+   "stato": "vacante"
+  },
+  "A-141": {
+   "stato": "vacante"
+  },
+  "A-142": {
+   "stato": "assegnato",
+   "nome": "Sraidi Mohamed"
+  },
+  "A-143": {
+   "stato": "assegnato",
+   "nome": "De Pascali Settimio"
+  },
+  "A-144": {
+   "stato": "assegnato",
+   "nome": "Paglialonga Walter"
+  },
+  "A-145": {
+   "stato": "assegnato",
+   "nome": "Paglialonga Walter"
+  },
+  "A-146": {
+   "stato": "vacante"
+  },
+  "A-147": {
+   "stato": "vacante"
+  },
+  "A-148": {
+   "stato": "vacante"
+  },
+  "A-149": {
+   "stato": "assegnato",
+   "nome": "Frassante Fernando"
+  },
+  "A-150": {
+   "stato": "vacante"
+  },
+  "A-151": {
+   "stato": "vacante"
+  },
+  "A-152": {
+   "stato": "vacante"
+  },
+  "A-153": {
+   "stato": "vacante"
+  },
+  "A-154": {
+   "stato": "vacante"
+  },
+  "A-155": {
+   "stato": "vacante"
+  },
+  "A-156": {
+   "stato": "vacante"
+  },
+  "A-157": {
+   "stato": "vacante"
+  },
+  "A-158": {
+   "stato": "vacante"
+  },
+  "A-159": {
+   "stato": "vacante"
+  },
+  "A-160": {
+   "stato": "vacante"
+  },
+  "A-161": {
+   "stato": "vacante"
+  },
+  "A-162": {
+   "stato": "vacante"
+  },
+  "A-163": {
+   "stato": "vacante"
+  },
+  "A-164": {
+   "stato": "vacante"
+  },
+  "A-165": {
+   "stato": "vacante"
+  },
+  "A-166": {
+   "stato": "vacante"
+  },
+  "B-1": {
+   "stato": "assegnato",
+   "nome": "Madaghiele Alessandro"
+  },
+  "B-2": {
+   "stato": "assegnato",
+   "nome": "Provenzano Giovanni"
+  },
+  "B-3": {
+   "stato": "assegnato",
+   "nome": "Benegiamo Oronzo"
+  },
+  "B-4": {
+   "stato": "assegnato",
+   "nome": "Greco Servizi Ambientali S.R.L."
+  },
+  "B-5": {
+   "stato": "assegnato",
+   "nome": "Mele Marco"
+  },
+  "B-6": {
+   "stato": "assegnato",
+   "nome": "Rizzo Marco"
+  },
+  "B-7": {
+   "stato": "assegnato",
+   "nome": "Palumbo Lorenzo"
+  },
+  "B-8": {
+   "stato": "vacante"
+  },
+  "B-9": {
+   "stato": "assegnato",
+   "nome": "Cirfera Daniela"
+  },
+  "B-10": {
+   "stato": "assegnato",
+   "nome": "Paglialonga Daniele"
+  },
+  "C-1": {
+   "stato": "assegnato",
+   "nome": "Calo' Enzo"
+  },
+  "C-2": {
+   "stato": "vacante"
+  },
+  "C-3": {
+   "stato": "assegnato",
+   "nome": "Mazzotta Santo"
+  },
+  "C-4": {
+   "stato": "assegnato",
+   "nome": "Spalluto Pasquale"
+  },
+  "C-5": {
+   "stato": "assegnato",
+   "nome": "Greco Gianluca"
+  },
+  "C-6": {
+   "stato": "assegnato",
+   "nome": "Madaro Graziano"
+  },
+  "C-7": {
+   "stato": "assegnato",
+   "nome": "De Nardo Rita"
+  },
+  "C-8": {
+   "stato": "assegnato",
+   "nome": "Russo Franco"
+  },
+  "C-9": {
+   "stato": "assegnato",
+   "nome": "Trianni Alessandro"
+  },
+  "C-10": {
+   "stato": "assegnato",
+   "nome": "Pellegrino Vincenzo"
+  },
+  "C-11": {
+   "stato": "vacante"
+  },
+  "C-12": {
+   "stato": "assegnato",
+   "nome": "Cataldi Simone"
+  },
+  "D-1": {
+   "stato": "assegnato",
+   "nome": "Victoria S.R.L."
+  },
+  "D-2": {
+   "stato": "assegnato",
+   "nome": "Petracca Angelo Quintino"
+  },
+  "D-3": {
+   "stato": "assegnato",
+   "nome": "Vitale Lucio James"
+  },
+  "D-4": {
+   "stato": "assegnato",
+   "nome": "Vitale Lucio James"
+  },
+  "D-5": {
+   "stato": "assegnato",
+   "nome": "Fashion di Dollorenzo Antonio"
+  },
+  "D-6": {
+   "stato": "assegnato",
+   "nome": "Russo Pasquale Lillino"
+  },
+  "D-7": {
+   "stato": "assegnato",
+   "nome": "Marrocco Raffaele"
+  },
+  "D-8": {
+   "stato": "assegnato",
+   "nome": "Maruccia Fernando"
+  },
+  "D-9": {
+   "stato": "assegnato",
+   "nome": "De Magistri Marco"
+  },
+  "D-10": {
+   "stato": "assegnato",
+   "nome": "Luzio Luigi"
+  },
+  "D-11": {
+   "stato": "assegnato",
+   "nome": "Fari' Mino"
+  },
+  "D-12": {
+   "stato": "assegnato",
+   "nome": "Bruno Luigi"
+  },
+  "D-13/14": {
+   "stato": "assegnato",
+   "nome": "Singh Harpreet"
+  },
+  "D-15": {
+   "stato": "vacante"
+  },
+  "D-16": {
+   "stato": "vacante"
+  },
+  "D-17": {
+   "stato": "assegnato",
+   "nome": "Tavola Alessandro"
+  },
+  "D-18": {
+   "stato": "assegnato",
+   "nome": "Russo Simone"
+  },
+  "D-19": {
+   "stato": "assegnato",
+   "nome": "Exclusive Shoes Societa' A Responsabilita' Limitata"
+  },
+  "D-20": {
+   "stato": "assegnato",
+   "nome": "Agrimi Rosanna"
+  },
+  "D-21": {
+   "stato": "assegnato",
+   "nome": "Scarpe Diem Calzature & Pelletteria di Gagliardi Cesare"
+  },
+  "D-22": {
+   "stato": "vacante"
+  },
+  "D-23": {
+   "stato": "assegnato",
+   "nome": "Giannotta Salvatore"
+  },
+  "D-24": {
+   "stato": "assegnato",
+   "nome": "Giagnotti Valeria"
+  },
+  "D-25": {
+   "stato": "assegnato",
+   "nome": "Evolution di Luceri Gianpiero"
+  },
+  "D-26": {
+   "stato": "assegnato",
+   "nome": "Candido Fabio"
+  },
+  "D-27/28": {
+   "stato": "assegnato",
+   "nome": "Marrocco Mirco Salvatore"
+  },
+  "D-29": {
+   "stato": "assegnato",
+   "nome": "F.A Off Limits di Fuso Alessandro Antonio"
+  },
+  "D-30": {
+   "stato": "assegnato",
+   "nome": "F.A Off Limits di Fuso Alessandro Antonio"
+  },
+  "D-31": {
+   "stato": "assegnato",
+   "nome": "Gabellone Angelo Pasquale"
+  },
+  "D-32": {
+   "stato": "assegnato",
+   "nome": "Lorenzo Gianni"
+  },
+  "D-33": {
+   "stato": "vacante"
+  },
+  "D-34": {
+   "stato": "vacante"
+  },
+  "D-35": {
+   "stato": "vacante"
+  },
+  "D-36": {
+   "stato": "assegnato",
+   "nome": "Antonucci Vito"
+  },
+  "D-37": {
+   "stato": "assegnato",
+   "nome": "Rana Asif Rana"
+  },
+  "D-38": {
+   "stato": "assegnato",
+   "nome": "Panico Salvatore Antonio"
+  },
+  "D-39": {
+   "stato": "assegnato",
+   "nome": "Panico Dario Palmiro"
+  },
+  "D-40": {
+   "stato": "assegnato",
+   "nome": "Ahmed Rana Sajjad"
+  },
+  "D-41": {
+   "stato": "assegnato",
+   "nome": "Diouf Khadim"
+  },
+  "D-42": {
+   "stato": "vacante"
+  },
+  "D-43": {
+   "stato": "assegnato",
+   "nome": "Majdi Youness"
+  },
+  "D-44": {
+   "stato": "assegnato",
+   "nome": "Nocera Gian Carlo"
+  },
+  "D-45": {
+   "stato": "assegnato",
+   "nome": "Rana Muhammad Ahmed Shahzad"
+  },
+  "D-46": {
+   "stato": "assegnato",
+   "nome": "Raza Rana Ali"
+  },
+  "D-47": {
+   "stato": "assegnato",
+   "nome": "Pranzo Antonio"
+  },
+  "E-1": {
+   "stato": "vacante"
+  },
+  "E-2": {
+   "stato": "vacante"
+  },
+  "E-2bis": {
+   "stato": "vacante"
+  },
+  "E-3": {
+   "stato": "assegnato",
+   "nome": "Petracca Dario"
+  },
+  "E-4": {
+   "stato": "vacante"
+  },
+  "E-5/6": {
+   "stato": "vacante"
+  },
+  "E-7": {
+   "stato": "vacante"
+  },
+  "E-8": {
+   "stato": "assegnato",
+   "nome": "Miccoli Angelo"
+  },
+  "E-9": {
+   "stato": "assegnato",
+   "nome": "Miccoli Antonio Giovanni"
+  },
+  "E-10": {
+   "stato": "assegnato",
+   "nome": "Duma Antonio"
+  },
+  "E-11": {
+   "stato": "vacante"
+  },
+  "E-12": {
+   "stato": "assegnato",
+   "nome": "Cimino Tommaso"
+  },
+  "E-13": {
+   "stato": "vacante"
+  },
+  "E-14": {
+   "stato": "vacante"
+  },
+  "E-15": {
+   "stato": "assegnato",
+   "nome": "Maniglia Francesco"
+  },
+  "E-16": {
+   "stato": "assegnato",
+   "nome": "Miccoli Giusto"
+  },
+  "E-17": {
+   "stato": "vacante"
+  },
+  "E-18": {
+   "stato": "assegnato",
+   "nome": "Serra Gian Luigi"
+  },
+  "E-19": {
+   "stato": "assegnato",
+   "nome": "Levanto Giampiero"
+  },
+  "E-20": {
+   "stato": "vacante"
+  },
+  "E-21": {
+   "stato": "assegnato",
+   "nome": "Terrecotte Fernando Falcone di Romualdo e Antonio Falcone S.N.C."
+  },
+  "E-22": {
+   "stato": "assegnato",
+   "nome": "Miccoli Damiano Donato"
+  },
+  "PV-1": {
+   "stato": "vacante"
+  },
+  "PV-2": {
+   "stato": "vacante"
+  },
+  "PV-3": {
+   "stato": "vacante"
+  },
+  "UOVA-1": {
+   "stato": "vacante"
+  }
+ }
+}
