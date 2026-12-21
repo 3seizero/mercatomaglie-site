@@ -2,6 +2,8 @@
 
 Rigenera i due PDF per la stampa (`docs/pannelli/Pannello-01-espositori.pdf` e `Pannello-02-piantina.pdf`),
 identici a quelli del 24/09/2026 (copie in `docs/pannelli/originali-2026-09-24/`), con i dati aggiornati.
+Dal 21/12/2026 con i testi anche in inglese (settori, legenda, didascalia del QR, "Sei qui", area bar) e il
+segnaposto "Sei qui" all'angolo in basso a destra dell'area Bar & Area Eventi.
 
 ```bash
 pip install -r scripts/pannelli/requirements.txt        # reportlab, pdfrw

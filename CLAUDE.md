@@ -138,7 +138,9 @@ git add . && git commit -m "descrizione" && git push
   (`node scripts/firebase/esporta-pannelli.mjs` prima) e dall'SVG della planimetria; QR verso /app/.
   Ricostruito il 18/12/2026 dai PDF del 24/09 (originali in `docs/pannelli/originali-2026-09-24/`, la chat
   che li aveva creati non è più disponibile); vedi scripts/pannelli/README.md. Sul server i PDF stanno in
-  `mercati.visitmaglie.com/downloads/` (caricati a mano, fuori dal deploy Git).
+  `mercati.visitmaglie.com/downloads/` (caricati a mano via ssh, fuori dal deploy Git): dal 18/12/2026
+  `Pannello-01-espositori.pdf` / `Pannello-02-piantina.pdf` = nuovi con QR, `...-NOQRCode.pdf` = originali
+  del 24/09 (nomi scelti da Carlo). Non sovrascrivere mai i file esistenti senza ok: nuove versioni accanto.
 
 ## Prossimi sviluppi pianificati
 - [x] Firebase Firestore (presenze; anagrafiche ancora dal bundle)

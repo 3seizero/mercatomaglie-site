@@ -69,12 +69,12 @@ VERDE_AIUOLE = cmyk(.198, 0, .335, .227)  # #9ec583
 ALTRE = cmyk(0, .026, .069, .09)
 ALTRE_BORDO = cmyk(0, .04, .1, .216)
 
-SETTORI = {  # nome sul pannello 1, colore del quadratino (pannello 1), colore in piantina (pannello 2)
-    'A': ('ABBIGLIAMENTO E BIANCHERIA', cmyk(0, .714, 0, .122), cmyk(0, .37, 0, .067)),
-    'B': ('ABBIGLIAMENTO USATO', cmyk(.6, .333, 0, 0), cmyk(.329, .184, 0, 0)),
-    'C': ('ALIMENTARI', cmyk(0, .396, .71, 0), cmyk(0, .22, .392, 0)),
-    'D': ('CALZATURE', cmyk(.769, .769, 0, 0), cmyk(.424, .424, 0, 0)),
-    'E': ('CASALINGHI, FERRAMENTA E FIORI', cmyk(.833, 0, .833, .2), cmyk(.414, 0, .414, .11)),
+SETTORI = {  # nome sul pannello 1, colore del quadratino (pannello 1), colore in piantina (pannello 2), nome inglese
+    'A': ('ABBIGLIAMENTO E BIANCHERIA', cmyk(0, .714, 0, .122), cmyk(0, .37, 0, .067), 'Clothing and household linen'),
+    'B': ('ABBIGLIAMENTO USATO', cmyk(.6, .333, 0, 0), cmyk(.329, .184, 0, 0), 'Second-hand clothing'),
+    'C': ('ALIMENTARI', cmyk(0, .396, .71, 0), cmyk(0, .22, .392, 0), 'Food'),
+    'D': ('CALZATURE', cmyk(.769, .769, 0, 0), cmyk(.424, .424, 0, 0), 'Footwear'),
+    'E': ('CASALINGHI, FERRAMENTA E FIORI', cmyk(.833, 0, .833, .2), cmyk(.414, 0, .414, .11), 'Housewares, hardware and flowers'),
 }
 
 # ---------------------------------------------------------------- font
@@ -247,7 +247,9 @@ def piede(p, righe_it, righe_en):
         p.testo_centro(MX + 30 * mm, 76 * mm, 'QR CODE', 'bd', 20, TERRA_CHIARO, 2)
         p.testo_centro(MX + 30 * mm, 67 * mm, '6 \u00d7 6 cm', 'rg', 18, TERRA_CHIARO)
     for i, s in enumerate(('Inquadra per aprire', 'la mappa live', 'sul telefono')):
-        p.testo(110 * mm, 87 * mm - i * 11 * mm, s, 'rg', 26, SABBIA)
+        p.testo(110 * mm, 95 * mm - i * 10.5 * mm, s, 'rg', 26, SABBIA)
+    for i, s in enumerate(('Scan to open the live map', 'on your phone')):   # inglese (21/12/2026)
+        p.testo(110 * mm, 59 * mm - i * 10 * mm, s, 'it', 24, SABBIA_SCURA)
     dx = MX + CW
     for y, s in zip((253.6373, 222.683), righe_it):
         p.testo_dx(dx, y, s, 'rg', 26, BIANCO)
@@ -299,6 +301,7 @@ PAD = 6 * mm
 RIGA_MIN = 10.8 * mm            # altezza del riquadro codice per un posteggio
 COD_PASSO = 10.2 * mm           # passo tra due codici nello stesso riquadro (posteggi doppi)
 INTERLINEA = 8.8 * mm
+TESTATA_EN = 5.6 * mm          # spazio in più sotto la testata di settore per il nome inglese
 
 
 def chiave_posteggio(pid):
@@ -378,12 +381,13 @@ def elenco_espositori(p, righe, k):
         return codici, rn, box_h, max(box_h, len(rn) * interl) + aria
 
     def testata(x, y, sett):
-        nome, colore, _ = SETTORI[sett]
+        nome, colore, _, inglese = SETTORI[sett]
         bx, by = x + PAD, y - 13 * mm
         p.box(bx, by, 13 * mm, 13 * mm, 2 * mm, riemp=colore)
         p.testo_centro(bx + 6.5 * mm, by + 2.6 * mm, sett, 'xb', 30, BIANCO)
         p.testo(bx + 17 * mm, by + 3.1 * mm, nome, 'bd', 26, TERRA, 1.1)
-        yl = by - 4 * mm
+        p.testo(bx + 17 * mm, by - 5.4 * mm, inglese, 'pi', 24, TERRA_MEDIO)   # nome in inglese (21/12/2026)
+        yl = by - 4 * mm - TESTATA_EN
         p.linea(x + PAD, yl, x + COL_W - PAD, yl, OCRA, 0.5 * mm)
         return yl - 2.2 * mm
 
@@ -396,7 +400,7 @@ def elenco_espositori(p, righe, k):
         primo = misura(elenco[0][1], elenco[0][2])[3]
         if y != COL_Y1 - PAD:
             y -= 5.8 * mm * k
-            if y - 13 * mm - 6.2 * mm - primo < limite:
+            if y - 13 * mm - 6.2 * mm - TESTATA_EN - primo < limite:
                 col, y = col + 1, COL_Y1 - PAD
                 if col >= len(colonne):
                     return False
@@ -586,8 +590,9 @@ def pannello_piantina(loghi, percorso):
     bx = [T(*q) for q in bar[:-1]]
     xc = (min(q[0] for q in bx) + max(q[0] for q in bx)) / 2
     yc = (min(q[1] for q in bx) + max(q[1] for q in bx)) / 2
-    p.testo_centro(xc + 0.53, yc + 6.234, 'BAR &', 'xb', 26, TERRA, 2)
-    p.testo_centro(xc + 0.53, yc - 24.948, 'AREA EVENTI', 'xb', 26, TERRA, 2)
+    p.testo_centro(xc + 0.53, yc + 20, 'BAR &', 'xb', 26, TERRA, 2)   # 21/12/2026: alzato per la riga inglese
+    p.testo_centro(xc + 0.53, yc - 11, 'AREA EVENTI', 'xb', 26, TERRA, 2)
+    p.testo_centro(xc + 0.53, yc - 38, 'Bar & event area', 'pi', 28, TERRA)
 
     # parcheggi
     for x, y in ((576.84, 1323.555), (882.5968, 1624.921), (1184.2, 1930.441)):
@@ -662,23 +667,27 @@ def pannello_piantina(loghi, percorso):
 
     # "Sei qui": segnaposto con la punta in (px, py), da spostare nel livello dedicato
     p.livello('Sei qui (spostabile)')
-    px, py = 1449.761, 998.3786
+    px, py = 1346.0, 1018.0   # 21/12/2026: angolo in basso a destra dell'area bar (prima 1449.761, 998.3786)
+    u = 0.7 * mm   # 21/12/2026: spillo ridotto al 70% per non coprire la scritta AREA EVENTI
     c.setFillColor(OCRA)
     c.setStrokeColor(BIANCO)
-    c.setLineWidth(0.8 * mm)
+    c.setLineWidth(0.6 * mm)
     path = c.beginPath()
     path.moveTo(px, py)
-    path.curveTo(px - 3 * mm, py + 6 * mm, px - 7.5 * mm, py + 10 * mm, px - 7.5 * mm, py + 16 * mm)
-    path.curveTo(px - 7.5 * mm, py + 21 * mm, px - 4 * mm, py + 24.5 * mm, px, py + 24.5 * mm)
-    path.curveTo(px + 4 * mm, py + 24.5 * mm, px + 7.5 * mm, py + 21 * mm, px + 7.5 * mm, py + 16 * mm)
-    path.curveTo(px + 7.5 * mm, py + 10 * mm, px + 3 * mm, py + 6 * mm, px, py)
+    path.curveTo(px - 3 * u, py + 6 * u, px - 7.5 * u, py + 10 * u, px - 7.5 * u, py + 16 * u)
+    path.curveTo(px - 7.5 * u, py + 21 * u, px - 4 * u, py + 24.5 * u, px, py + 24.5 * u)
+    path.curveTo(px + 4 * u, py + 24.5 * u, px + 7.5 * u, py + 21 * u, px + 7.5 * u, py + 16 * u)
+    path.curveTo(px + 7.5 * u, py + 10 * u, px + 3 * u, py + 6 * u, px, py)
     path.close()
     c.drawPath(path, stroke=1, fill=1)
     c.setFillColor(BIANCO)
-    c.circle(px, py + 16 * mm, 3 * mm, stroke=0, fill=1)
-    w = larg('SEI QUI', 'xb', 28, 3) + 10 * mm
-    p.box(px + 9.5 * mm, py, w, 13 * mm, 6.5 * mm, riemp=TERRA)
-    p.testo(px + 14.5 * mm, py + 3.4 * mm, 'SEI QUI', 'xb', 28, BIANCO, 3)
+    c.circle(px, py + 16 * u, 3 * u, stroke=0, fill=1)
+    # etichetta su due righe, italiano e inglese; il bordo alto resta sotto il posteggio C-6
+    w = max(larg('SEI QUI', 'xb', 26, 3), larg('You are here', 'it', 20)) + 10 * mm
+    ey = py - 10 * mm
+    p.box(px + 7 * mm, ey, w, 19 * mm, 5 * mm, riemp=TERRA)
+    p.testo(px + 12 * mm, ey + 9.6 * mm, 'SEI QUI', 'xb', 26, BIANCO, 3)
+    p.testo(px + 12 * mm, ey + 3.4 * mm, 'You are here', 'it', 20, SABBIA_SCURA)
     p.fine_livello()
 
     # legenda
@@ -686,32 +695,37 @@ def pannello_piantina(loghi, percorso):
     p.box(MX, 121 * mm, 475 * mm, 76 * mm, 5 * mm, riemp=BIANCO)
     p.box(MX, 121 * mm, 475 * mm, 76 * mm, 5 * mm, tratto=BORDO, spessore=0.4 * mm)
     p.testo(51 * mm, 184 * mm, 'LEGENDA', 'xb', 26, OCRA, 4)
+    p.testo(51 * mm + larg('LEGENDA', 'xb', 26, 4) + 5 * mm, 184 * mm, 'Key', 'pi', 30, TERRA_MEDIO)
     voci = [
-        (144.5669, 0, 'A', SETTORI['A'][2], TERRA_MEDIO, 'Abbigliamento e biancheria'),
-        (144.5669, 1, 'B', SETTORI['B'][2], TERRA_MEDIO, 'Abbigliamento usato'),
-        (144.5669, 2, 'C', SETTORI['C'][2], TERRA_MEDIO, 'Alimentari'),
-        (628.3663, 0, 'D', SETTORI['D'][2], TERRA_MEDIO, 'Calzature'),
-        (628.3663, 1, 'E', SETTORI['E'][2], TERRA_MEDIO, 'Casalinghi, ferramenta e fiori'),
-        (628.3663, 2, None, ALTRE, ALTRE_BORDO, 'Altre Attivit\u00e0'),
-        (1120.304, 0, None, SABBIA_SCURA, TERRA_MEDIO, 'Parcheggio'),
-        (1120.304, 1, None, VERDE_AIUOLE, TERRA_MEDIO, 'Aiuole'),
-        (1120.304, 2, None, OCRA_CHIARO, TERRA_MEDIO, 'Bar & Area Eventi'),
+        (144.5669, 0, 'A', SETTORI['A'][2], TERRA_MEDIO, 'Abbigliamento e biancheria', SETTORI['A'][3]),
+        (144.5669, 1, 'B', SETTORI['B'][2], TERRA_MEDIO, 'Abbigliamento usato', SETTORI['B'][3]),
+        (144.5669, 2, 'C', SETTORI['C'][2], TERRA_MEDIO, 'Alimentari', SETTORI['C'][3]),
+        (628.3663, 0, 'D', SETTORI['D'][2], TERRA_MEDIO, 'Calzature', SETTORI['D'][3]),
+        (628.3663, 1, 'E', SETTORI['E'][2], TERRA_MEDIO, 'Casalinghi, ferramenta e fiori', SETTORI['E'][3]),
+        (628.3663, 2, None, ALTRE, ALTRE_BORDO, 'Altre Attivit\u00e0', 'Other activities'),
+        (1120.304, 0, None, SABBIA_SCURA, TERRA_MEDIO, 'Parcheggio', 'Parking'),
+        (1120.304, 1, None, VERDE_AIUOLE, TERRA_MEDIO, 'Aiuole', 'Flower beds'),
+        (1120.304, 2, None, OCRA_CHIARO, TERRA_MEDIO, 'Bar & Area Eventi', 'Bar & event area'),
     ]
-    for x, riga, cod, riemp, tratto, testo in voci:
-        y = 165 * mm - riga * 16.5 * mm
+    for x, riga, cod, riemp, tratto, testo, inglese in voci:
+        y = 168 * mm - riga * 18.5 * mm   # righe più distanziate per la seconda riga in inglese
         p.box(x, y, 11 * mm, 11 * mm, 1.5 * mm, riemp=riemp, tratto=tratto, spessore=0.3 * mm)
         tx = x + 15 * mm
         if cod:
             pre = f'{cod} \u00b7 '
-            p.testo(tx, y + 2 * mm, pre, 'xb', 26, TERRA)
-            tx += larg(pre, 'xb', 26)
-        p.testo(tx, y + 2 * mm, testo, 'rg', 26, TERRA_TESTO)
+            p.testo(tx, y + 5.5 * mm, pre, 'xb', 24, TERRA)
+            tx += larg(pre, 'xb', 24)
+        p.testo(tx, y + 5.5 * mm, testo, 'rg', 24, TERRA_TESTO)
+        p.testo(tx, y - 2.4 * mm, inglese, 'it', 18, TERRA_MEDIO)   # inglese (21/12/2026)
     p.box(526 * mm, 121 * mm, 166 * mm, 76 * mm, 5 * mm, riemp=TERRA)
     p.testo(535 * mm, 184 * mm, 'COME SI LEGGE', 'xb', 26, OCRA_CHIARO, 4)
+    p.testo(535 * mm + larg('COME SI LEGGE', 'xb', 26, 4) + 5 * mm, 184 * mm, 'How to read', 'pi', 26, SABBIA_SCURA)
     p.box(535 * mm, 153 * mm, 36 * mm, 14 * mm, 2 * mm, riemp=SABBIA_SCURA)
     p.testo_centro(553 * mm, 156.5 * mm, 'A 30', 'xb', 32, TERRA)
-    p.testo(578 * mm, 162 * mm, 'settore A,', 'rg', 26, BIANCO)
-    p.testo(578 * mm, 151 * mm, 'posteggio 30', 'rg', 26, BIANCO)
+    p.testo(578 * mm, 164 * mm, 'settore A,', 'rg', 26, BIANCO)
+    p.testo(578 * mm, 154 * mm, 'posteggio 30', 'rg', 26, BIANCO)
+    p.testo(578 * mm, 141 * mm, 'sector A,', 'it', 22, SABBIA_SCURA)
+    p.testo(578 * mm, 132 * mm, 'stall 30', 'it', 22, SABBIA_SCURA)
     p.fine_livello()
 
     piede(p, ('Ogni posteggio ha un codice: settore e numero.',
